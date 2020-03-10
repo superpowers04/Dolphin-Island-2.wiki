@@ -1,6 +1,6 @@
 Current controls:
-`WASD/ARROW Keys = Movement`
-`Space/Z = Jump`
-`Left Click/X = Attack`
-`Right Click/C = Dash`
+<br>`WASD/ARROW Keys = Movement`<br>
+`Space/Z = Jump`<br>
+`Left Click/X = Attack`<br>
+`Right Click/C = Dash`<br>
 `L = Reset in case you get stuck`
