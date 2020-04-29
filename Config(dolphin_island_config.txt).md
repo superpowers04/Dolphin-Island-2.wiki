@@ -1,5 +1,6 @@
 # Default config file as of April 29, 2020:<br>
-```[config]
+```
+[config]
 
 FPS=60
 OS="(Varies on machine)"
@@ -20,7 +21,8 @@ FPS: The framerate the game runs at, higher then 60 is not garrenteed to run nor
 Version : No use other then to validate that the config file exists at the moment<br>
 OS : Last operating system that the game was run on, Has no effect<br>
 
-Key_(function) : Changes specified key bound to function, Alternative controls as example:<br> ```key_attack="c"
+Key_(function) : Changes specified key bound to function, Alternative controls as example:<br> ```
+key_attack="c"
 key_dash="x"
 key_jump="z"
 key_down="down"
