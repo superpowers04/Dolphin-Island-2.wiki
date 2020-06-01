@@ -20,7 +20,7 @@ Extra Information:
 
 
 Example config for controls:
-```;Alternative controls
+```Alternative controls
 key_attack="c"
 key_dash="x"
 key_jump="z"
