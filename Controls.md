@@ -7,7 +7,7 @@ Default controls:
 `Right Click/Shift = Dash`<br>
 `L = Reset in case you get stuck`(Unrebindable)<br>
 `P = Pause`(Unrebindable)<br>
-Controller Controls(Unrebindable):
+Controller Controls(Unrebindable):<br>
 `A = Jump`<br>
 `B = Dash`<br>
 `X = Attack`<br>
