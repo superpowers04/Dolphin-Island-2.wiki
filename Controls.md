@@ -1,4 +1,4 @@
-Default controls:
+# Default controls:
 <br>`AD = Movement`<br>
 `S = Crouch/Slide`<br>
 `W = charged attack(Unlockable later)`<br>
@@ -13,13 +13,14 @@ Controller Controls(Unrebindable):<br>
 `X = Attack`<br>
 `Y/Start = Pause`<br>
 
-Extra Information:
+
+# Extra Information:
  You can change your controls in the config file, Launching the game will create the file if it already doesn't exist
  You can dash in any direction by holding a direction and then dashing
  If you dash correctly towards the ground then you can get a speed boost and some height(May or may not be stolen from Celeste)
 
 
-Example config for controls:
+# Example config for controls:
 ```Alternative controls
 key_attack="c"
 key_dash="x"
