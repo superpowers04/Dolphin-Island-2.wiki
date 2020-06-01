@@ -1,10 +1,12 @@
 Default controls:
-<br>`ASD = Movement`<br>
+<br>`AD = Movement`<br>
+`S = Crouch/Slide`<br>
 `W = charged attack(Unlockable later)`<br>
 `Space = Jump`<br>
 `Left Click/Ctrl = Attack`<br>
 `Right Click/Shift = Dash`<br>
-`L = Reset in case you get stuck`
+`L = Reset in case you get stuck`(Unrebindable)<br>
+`P = Pause`(Unrebindable)<br>
 Extra Information:
  You can change your controls in the config file, Launching the game will create the file if it already doesn't exist
  You can dash in any direction by holding a direction and then dashing
