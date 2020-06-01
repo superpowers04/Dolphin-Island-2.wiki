@@ -7,10 +7,17 @@ Default controls:
 `Right Click/Shift = Dash`<br>
 `L = Reset in case you get stuck`(Unrebindable)<br>
 `P = Pause`(Unrebindable)<br>
+Controller Controls(Unrebindable):
+`A = Jump`<br>
+`B = Dash`<br>
+`X = Attack`<br>
+`Y/Start = Pause`<br>
+
 Extra Information:
  You can change your controls in the config file, Launching the game will create the file if it already doesn't exist
  You can dash in any direction by holding a direction and then dashing
  If you dash correctly towards the ground then you can get a speed boost and some height(May or may not be stolen from Celeste)
+
 
 Example config for controls:
 ```;Alternative controls
