@@ -16,7 +16,7 @@ key_left="a"
 key_right="d"
 key_up="w"
 ```
-#Location: <br>
+# Location: <br>
 `~/.godot/app_userdata/Dolphin Island 2` for linux/MacOS
 `%appdata%\Godot\app_userdata\Dolphin Island 2` for Windows
 # Options:<br>
