@@ -16,6 +16,9 @@ key_left="a"
 key_right="d"
 key_up="w"
 ```
+#Location: <br>
+`~/.godot/app_userdata/Dolphin Island 2` for linux/MacOS
+`%appdata%\Godot\app_userdata\Dolphin Island 2` for Windows
 # Options:<br>
 FPS: The framerate the game runs at, higher then 60 is not garrenteed to run normally<br>
 Version : No use other then to validate that the config file exists at the moment<br>
