@@ -15,9 +15,10 @@ Controller Controls(Unrebindable):<br>
 
 
 # Extra Information:
- You can change your controls in the config file, Launching the game will create the file if it already doesn't exist
- You can dash in any direction by holding a direction and then dashing
- If you dash correctly towards the ground then you can get a speed boost and some height(May or may not be stolen from Celeste)
+ You can change your controls in the config file, Launching the game will create the file if it already doesn't exist<br>
+ You can dash in any direction by holding a direction and then dashing<br>
+ If you dash correctly towards the ground then you can get a speed boost and some height(May or may not be stolen from Celeste)<br>
+ Pressing P(Cannot be rebound) to open the pause screen will show your controls 
 
 
 # Example config for controls:
